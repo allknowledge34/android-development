@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Firstapp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/tf_primary</item>
+        <item name="colorOnPrimary">@color/tf_on_primary</item>
+        <item name="colorPrimaryContainer">@color/tf_primary_soft</item>
+        <item name="colorOnPrimaryContainer">@color/tf_primary</item>
+        <item name="colorSurface">@color/tf_surface</item>
+        <item name="colorOnSurface">@color/tf_ink</item>
+        <item name="colorSurfaceVariant">@color/tf_surface_subtle</item>
+        <item name="colorOnSurfaceVariant">@color/tf_muted_ink</item>
+        <item name="colorOutline">@color/tf_border</item>
+        <item name="colorError">@color/tf_danger</item>
+        <item name="android:colorBackground">@color/tf_canvas</item>
+        <item name="android:windowBackground">@color/tf_canvas</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

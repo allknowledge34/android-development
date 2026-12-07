@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="tf_canvas">#FFF7F7F5</color>
+    <color name="tf_surface">#FFFFFFFF</color>
+    <color name="tf_surface_subtle">#FFF0EFEA</color>
+    <color name="tf_ink">#FF111315</color>
+    <color name="tf_muted_ink">#FF5E6673</color>
+    <color name="tf_border">#FF111315</color>
+    <color name="tf_subtle_border">#FFD9DCE3</color>
+    <color name="tf_shadow">#FF111315</color>
+
+    <color name="tf_primary">#FF4F46E5</color>
+    <color name="tf_primary_soft">#FFEEF2FF</color>
+    <color name="tf_on_primary">#FFFFFFFF</color>
+
+    <color name="tf_success">#FF10B981</color>
+    <color name="tf_success_soft">#FFECFDF5</color>
+
+    <color name="tf_warning">#FFF59E0B</color>
+    <color name="tf_warning_soft">#FFFFFBEB</color>
+
+    <color name="tf_danger">#FFEF4444</color>
+    <color name="tf_danger_soft">#FFFEF2F2</color>
+</resources>
